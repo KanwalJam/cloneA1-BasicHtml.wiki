@@ -1,2 +1,1 @@
-Welcome to the cloneA1-BasicHtml wiki!
-![my image]("C:\Users\yasir\Downloads\Kjimage.jpg")
+![Kjimage](https://github.com/user-attachments/assets/18206527-f54a-4dc9-9f02-0072227db43b)
